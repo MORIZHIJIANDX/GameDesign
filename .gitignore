@@ -1,0 +1,24 @@
+# Build outputs
+build/
+out/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.exp
+
+# IDE / OS
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+
+# Generated temporary captures / logs / Python cache
+captures/
+*.log
+__pycache__/
+*.pyc

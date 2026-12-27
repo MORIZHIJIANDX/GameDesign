@@ -1,0 +1,52 @@
+{
+  "loadouts": [
+    {
+      "id": "rune_knight",
+      "displayName": "RUNE KNIGHT",
+      "dyePalette": 0,
+      "weaponLightColor": [0.22, 0.92, 1.0],
+      "slashColor": [0.24, 0.94, 1.0, 1.0],
+      "body":      { "mesh": "hero_body",         "tex": "tex_hero_face", "useDye": false },
+      "legs":      { "mesh": "legs_knight",       "tex": "",              "useDye": true },
+      "torso":     { "mesh": "torso_knight",      "tex": "",              "useDye": true,  "hideBodyMask": 1 },
+      "pauldrons": { "mesh": "pauldrons_knight",  "tex": "",              "useDye": true },
+      "cape":      { "mesh": "cape_scarf_red",    "tex": "",              "useDye": false },
+      "head":      { "mesh": "head_knight",       "tex": "",              "useDye": false },
+      "belt":      { "mesh": "belt_sash",         "tex": "",              "useDye": false },
+      "weapon":    { "mesh": "wep_greatsword",    "tex": "",              "useDye": false, "emissive": 0.55 },
+      "drone":     { "mesh": "prop_gun_drone",    "tex": "",              "useDye": false, "emissive": 0.15 }
+    },
+    {
+      "id": "steam_gunner",
+      "displayName": "STEAM GUNNER",
+      "dyePalette": 0,
+      "weaponLightColor": [1.0, 0.78, 0.25],
+      "slashColor": [1.0, 0.84, 0.30, 1.0],
+      "body":      { "mesh": "hero_body",         "tex": "tex_hero_face", "useDye": false },
+      "legs":      { "mesh": "legs_gunner",       "tex": "",              "useDye": true },
+      "torso":     { "mesh": "torso_gunner",      "tex": "",              "useDye": true,  "hideBodyMask": 1 },
+      "pauldrons": { "mesh": "pauldrons_gunner",  "tex": "",              "useDye": true },
+      "cape":      { "mesh": "cape_coat_teal",    "tex": "",              "useDye": true },
+      "head":      { "mesh": "head_gunner",       "tex": "",              "useDye": false },
+      "belt":      { "mesh": "belt_sash",         "tex": "",              "useDye": true },
+      "weapon":    { "mesh": "wep_cannon",        "tex": "",              "useDye": false, "emissive": 0.30 },
+      "drone":     { "mesh": "prop_gun_drone",    "tex": "",              "useDye": false, "emissive": 0.15 }
+    },
+    {
+      "id": "arcane_mage",
+      "displayName": "ARCANE MAGE",
+      "dyePalette": 0,
+      "weaponLightColor": [0.72, 0.45, 1.0],
+      "slashColor": [0.78, 0.46, 1.0, 1.0],
+      "body":      { "mesh": "hero_body",         "tex": "tex_hero_face", "useDye": false },
+      "legs":      { "mesh": "legs_mage",         "tex": "",              "useDye": true },
+      "torso":     { "mesh": "torso_mage",        "tex": "",              "useDye": true,  "hideBodyMask": 1 },
+      "pauldrons": { "mesh": "pauldrons_mage",    "tex": "",              "useDye": false, "emissive": 0.25 },
+      "cape":      { "mesh": "cape_mage_violet",  "tex": "",              "useDye": true },
+      "head":      { "mesh": "head_mage",         "tex": "",              "useDye": true },
+      "belt":      { "mesh": "belt_sash",         "tex": "",              "useDye": true },
+      "weapon":    { "mesh": "wep_staff",         "tex": "",              "useDye": false, "emissive": 0.45 },
+      "drone":     { "mesh": "prop_gun_drone",    "tex": "",              "useDye": false, "emissive": 0.15 }
+    }
+  ]
+}

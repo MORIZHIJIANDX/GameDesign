@@ -1,0 +1,50 @@
+{
+  "steps": [
+    { "cmd": "set_combat_flags", "args": { "zMagnetEnabled": true, "aiEnemiesActive": false } },
+    { "cmd": "set_render_flags", "args": { "logicWidth": 640, "logicHeight": 360, "stepped12fps": true, "snap8Dir": true, "outlineEnabled": true, "xrayEnabled": true, "showPixelHud": true, "showHitboxes": false } },
+    { "cmd": "set_camera", "args": { "pitchDeg": 18.0, "fovDeg": 42.0, "distance": 11.4, "lookAheadX": 1.1, "texelSnap": true, "overrideFree": false, "snapNow": true } },
+    { "cmd": "step_ticks", "args": { "ticks": 12 } },
+    { "cmd": "capture_screenshot", "args": { "path": "captures/01_sunlit_vista_overview.png", "mode": "swapchain" } },
+
+    { "cmd": "trigger_auto_combo" },
+    { "cmd": "step_ticks", "args": { "ticks": 68 } },
+    { "cmd": "capture_screenshot", "args": { "path": "captures/02_dnf_uppercut_juggle.png", "mode": "swapchain" } },
+
+    { "cmd": "step_ticks", "args": { "ticks": 26 } },
+    { "cmd": "capture_screenshot", "args": { "path": "captures/03_midair_juggle_slash.png", "mode": "swapchain" } },
+
+    { "cmd": "step_ticks", "args": { "ticks": 68 } },
+    { "cmd": "capture_screenshot", "args": { "path": "captures/04_draw_sword_slash.png", "mode": "swapchain" } },
+
+    { "cmd": "set_render_flags", "args": { "showHitboxes": true } },
+    { "cmd": "capture_screenshot", "args": { "path": "captures/05_hitbox_debug_view.png", "mode": "swapchain" } },
+    { "cmd": "set_render_flags", "args": { "showHitboxes": false } },
+
+    { "cmd": "reset_arena" },
+    { "cmd": "teleport_player", "args": { "pos": [-3.4, 0.0, -1.65], "yawDeg": 90.0, "snapCamera": true } },
+    { "cmd": "set_camera", "args": { "distance": 9.2, "snapNow": true } },
+    { "cmd": "step_ticks", "args": { "ticks": 8 } },
+    { "cmd": "capture_screenshot", "args": { "path": "captures/06_pillar_occlusion_xray.png", "mode": "swapchain" } },
+
+    { "cmd": "equip_loadout", "args": { "loadout": "steam_gunner", "dyePalette": 0 } },
+    { "cmd": "teleport_player", "args": { "pos": [5.4, 0.0, -0.9], "yawDeg": 135.0, "snapCamera": true } },
+    { "cmd": "set_camera", "args": { "distance": 8.4, "snapNow": true } },
+    { "cmd": "step_ticks", "args": { "ticks": 10 } },
+    { "cmd": "capture_screenshot", "args": { "path": "captures/07_steam_gunner_forge_light.png", "mode": "swapchain" } },
+
+    { "cmd": "equip_loadout", "args": { "loadout": "arcane_mage", "dyePalette": 4 } },
+    { "cmd": "teleport_player", "args": { "pos": [-0.5, 1.8, 7.6], "yawDeg": 180.0, "snapCamera": true } },
+    { "cmd": "set_camera", "args": { "distance": 9.6, "pitchDeg": 16.0, "snapNow": true } },
+    { "cmd": "step_ticks", "args": { "ticks": 10 } },
+    { "cmd": "capture_screenshot", "args": { "path": "captures/08_arcane_mage_upper_ruins.png", "mode": "swapchain" } },
+
+    { "cmd": "equip_loadout", "args": { "loadout": "rune_knight", "dyePalette": 0 } },
+    { "cmd": "teleport_player", "args": { "pos": [-7.6, 0.45, -1.2], "yawDeg": 135.0, "snapCamera": true } },
+    { "cmd": "set_camera", "args": { "distance": 10.6, "pitchDeg": 18.0, "lookAheadX": -0.6, "snapNow": true } },
+    { "cmd": "step_ticks", "args": { "ticks": 8 } },
+    { "cmd": "capture_screenshot", "args": { "path": "captures/09_medieval_shop_and_bridge.png", "mode": "swapchain" } },
+
+    { "cmd": "get_state" },
+    { "cmd": "quit" }
+  ]
+}
